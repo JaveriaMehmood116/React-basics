@@ -1,25 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+import HelloWorld from './HelloWorld';
+import ClickCounter from './ClickCounter';
+import ItemList from './ItemList';
+import UserForm from './UserForm';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <HelloWorld />
+      <ClickCounter />
+      <ItemList />
+      <UserForm />
     </div>
   );
 }
+
 
 export default App;
